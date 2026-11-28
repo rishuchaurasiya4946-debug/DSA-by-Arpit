@@ -262,4 +262,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2656-maximum-sum-with-exactly-k-elements) |
+## Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0104-maximum-depth-of-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0104-maximum-depth-of-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0104-maximum-depth-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
