@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0342-power-of-four) |
 | [0836-rectangle-overlap](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1201-ugly-number-iii) |
 | [2549-count-distinct-numbers-on-board](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2549-count-distinct-numbers-on-board) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/3875-construct-uniform-parity-array-i) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0875-koko-eating-bananas) |
+| [1201-ugly-number-iii](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1201-ugly-number-iii) |
 ## Sorting
 |  |
 | ------- |
@@ -278,4 +280,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0104-maximum-depth-of-binary-tree) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
