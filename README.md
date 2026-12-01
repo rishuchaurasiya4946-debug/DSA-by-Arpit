@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0540-single-element-in-a-sorted-array) |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0682-baseball-game](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0724-find-pivot-index) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0088-merge-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0349-intersection-of-two-arrays) |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1657-determine-if-two-strings-are-close](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1657-determine-if-two-strings-are-close) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0567-permutation-in-string) |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0876-middle-of-the-linked-list](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0876-middle-of-the-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Matrix
@@ -169,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0496-next-greater-element-i) |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0682-baseball-game](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0735-asteroid-collision) |
 | [0901-online-stock-span](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0901-online-stock-span) |
@@ -244,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0496-next-greater-element-i) |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0901-online-stock-span](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
@@ -268,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 ## Tree
 |  |
