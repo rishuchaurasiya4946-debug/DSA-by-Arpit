@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0496-next-greater-element-i) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0933-number-of-recent-calls) |
@@ -338,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0232-implement-queue-using-stacks) |
 | [0933-number-of-recent-calls](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0933-number-of-recent-calls) |
 | [2073-time-needed-to-buy-tickets](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2073-time-needed-to-buy-tickets) |
