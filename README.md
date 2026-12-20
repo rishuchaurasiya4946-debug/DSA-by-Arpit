@@ -253,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0155-min-stack) |
 | [0901-online-stock-span](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0933-number-of-recent-calls) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0933-number-of-recent-calls) |
 ## Enumeration
 |  |
 | ------- |
@@ -329,4 +331,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1657-determine-if-two-strings-are-close](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1657-determine-if-two-strings-are-close) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
