@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0342-power-of-four) |
 | [0836-rectangle-overlap](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1201-ugly-number-iii) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2549-count-distinct-numbers-on-board](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2549-count-distinct-numbers-on-board) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/3875-construct-uniform-parity-array-i) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0342-power-of-four) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/3483-unique-3-digit-even-numbers) |
 ## Array
 |  |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0946-validate-stack-sequences](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0946-validate-stack-sequences) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1672-richest-customer-wealth](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1672-richest-customer-wealth) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2073-time-needed-to-buy-tickets) |
 | [2104-sum-of-subarray-ranges](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -193,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0735-asteroid-collision) |
 | [0946-validate-stack-sequences](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0946-validate-stack-sequences) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2073-time-needed-to-buy-tickets](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2073-time-needed-to-buy-tickets) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -343,5 +347,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0232-implement-queue-using-stacks) |
 | [0933-number-of-recent-calls](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0933-number-of-recent-calls) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
