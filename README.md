@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0088-merge-sorted-array) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0125-valid-palindrome) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0005-longest-palindromic-substring) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0392-is-subsequence) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -349,4 +352,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0933-number-of-recent-calls](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0933-number-of-recent-calls) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/2073-time-needed-to-buy-tickets) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
