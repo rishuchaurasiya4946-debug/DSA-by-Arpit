@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0875-koko-eating-bananas) |
 | [0896-monotonic-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0896-monotonic-array) |
 | [0946-validate-stack-sequences](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0946-validate-stack-sequences) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1672-richest-customer-wealth](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1672-richest-customer-wealth) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0342-power-of-four) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1018-binary-prefix-divisible-by-5) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Binary Search
 |  |
