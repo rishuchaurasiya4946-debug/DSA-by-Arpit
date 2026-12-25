@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0342-power-of-four) |
 | [0836-rectangle-overlap](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1201-ugly-number-iii) |
@@ -358,4 +359,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0005-longest-palindromic-substring) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
