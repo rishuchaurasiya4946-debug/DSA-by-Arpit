@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0231-power-of-two) |
+| [0279-perfect-squares](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0342-power-of-four) |
 | [0836-rectangle-overlap](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0836-rectangle-overlap) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0005-longest-palindromic-substring) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0279-perfect-squares](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0279-perfect-squares) |
 | [0392-is-subsequence](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0392-is-subsequence) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Trie
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0279-perfect-squares](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0279-perfect-squares) |
 ## Binary Tree
 |  |
 | ------- |
@@ -406,4 +409,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0204-count-primes) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
