@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0342-power-of-four) |
+| [0343-integer-break](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0343-integer-break) |
 | [0836-rectangle-overlap](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1201-ugly-number-iii) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0005-longest-palindromic-substring) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0279-perfect-squares](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0279-perfect-squares) |
+| [0343-integer-break](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0343-integer-break) |
 | [0392-is-subsequence](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0392-is-subsequence) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Trie
