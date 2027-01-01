@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0319-bulb-switcher) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0278-first-bad-version) |
@@ -384,4 +386,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0278-first-bad-version) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
