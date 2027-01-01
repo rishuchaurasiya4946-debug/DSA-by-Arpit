@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0342-power-of-four) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0137-single-number-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0349-intersection-of-two-arrays) |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0204-count-primes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/3483-unique-3-digit-even-numbers) |
 ## Geometry
 |  |
@@ -344,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
@@ -390,4 +394,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0069-sqrtx) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/rishuchaurasiya4946-debug/DSA-by-Arpit/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
